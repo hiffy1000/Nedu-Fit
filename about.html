@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Your Brand Name</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css">
+     
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+   <!-- Header/Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center font-pacifico">
+                    <a href="#" class="text-2xl font-bold text-gray-800">NEDU <span class="text-red-500">FIT</span></a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium">Home</a>
+                    <a href="#shop" class="nav-link text-gray-700 hover:text-gray-900 font-medium">Shop</a>
+                    <a href="product.html" class="nav-link text-gray-700 hover:text-gray-900 font-medium">Collections</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-gray-900 font-medium">About</a>
+                    <a href="index.html#contact" class="nav-link text-gray-700 hover:text-gray-900 font-medium">Contact</a>
+                </nav>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+                
+                <!-- Icons -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#" class="text-gray-700 hover:text-gray-900 relative">
+                        <i class="fas fa-search text-lg"></i>
+                    </a>
+                    <a href="#" class="text-gray-700 hover:text-gray-900 relative">
+                        <i class="fas fa-user text-lg"></i>
+                    </a>
+                    <a href="#" class="text-gray-700 hover:text-gray-900 relative cart-trigger">
+                        <i class="fas fa-shopping-bag text-lg"></i>
+                        <span class="cart-count hidden">0</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Mobile Navigation -->
+         <!-- Mobile Navigation -->
+<div id="mobile-menu" class="md:hidden hidden py-4">
+    <div class="flex flex-col space-y-4">
+        <a href="index.html" class="mobile-nav-link text-gray-700 hover:text-gray-900 font-medium">Home</a>
+        <a href="#shop" class="mobile-nav-link text-gray-700 hover:text-gray-900 font-medium">Shop</a>
+        <a href="product.html" class="mobile-nav-link text-gray-700 hover:text-gray-900 font-medium">Collections</a>
+        <a href="about.html" class="mobile-nav-link text-gray-700 hover:text-gray-900 font-medium">About</a>
+        <a href="#contact" class="mobile-nav-link text-gray-700 hover:text-gray-900 font-medium">Contact</a>
+    </div>
+</div>
+
+    </header>
+     <!-- Hero Section -->
+    <section 
+  class="relative h-[60vh] flex items-center justify-center bg-center bg-cover"
+  style="background-image: url('https://media.istockphoto.com/id/1038042012/photo/sewing-the-buttons-to-the-jacket.jpg?s=612x612&w=0&k=20&c=Hh_xkeo3uSr0T0IQ8T7KU2PPGFBPj1uWbzg_gOAA9KI=');">
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 text-center text-yellow-400 space-y-4 px-4 font-awesome mt-5">
+    <h1 class="text-4xl md:text-5xl font-bold animate-fadeInUp">About Us</h1>
+    <p class="text-1xl md:text-2xl max-w-5xl text-white mx-auto animate-fadeInUp delay-200">
+      Discover the passion and dedication behind our brand as we strive to deliver exceptional products and experiences.
+    </p>
+  </div>
+
+</section>
+
+
+
+
+<!-- Custom Animations -->
+<style>
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  .animate-fadeIn {
+    animation: fadeIn 2s ease-in forwards;
+  }
+
+  @keyframes slideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  .animate-slideUp {
+    animation: slideUp 1.5s ease-out forwards;
+  }
+
+  @keyframes bounceSlow {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  .animate-bounceSlow {
+    animation: bounceSlow 3s infinite;
+  }
+</style>
+
+
+    <!-- Our Story Section -->
+    <section class="section our-story">
+        <div class="container">
+            <div class="section-title">
+                <h2>Who We Are</h2>
+                <p>Learn about our journey and what drives us to deliver excellence every day.</p>
+            </div>
+            <div class="story-content">
+                <div class="story-text">
+                    <h3>From Humble Beginnings</h3>
+                    <p>Founded in 2024, Nedu Fit started as a small boutique in downtown Seattle with a simple mission: to provide high-quality products that enhance our customers' lives. What began as a passion project between two college friends has now grown into a thriving e-commerce business serving customers across the country.</p>
+                    <p>Our commitment to quality, sustainability, and customer satisfaction has remained unchanged throughout our growth. We carefully curate every product in our collection, ensuring they meet our strict standards for design, functionality, and ethical production.</p>
+                    <p>Today, we're proud to be a trusted name in online retail, but we'll always remember our roots and the values that got us here.</p>
+                </div>
+                <div class="story-image">
+                    <img src="https://media.istockphoto.com/id/1210584470/photo/menswear-store.jpg?s=612x612&w=0&k=20&c=8YjvKhiJjOlm7APvfmdpkAfn7Xm1xy0niLhMkcHvc84=" alt="Our team working together">
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Featured Categories -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Shop by Category</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <a href="product.html" class="group relative overflow-hidden rounded-lg h-48 md:h-64">
+                    <div class="absolute inset-0 bg-cover bg-center transition duration-500 group-hover:scale-110" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY1TFi4685K0BCvWtsnzDuwqcymlNhuMxNrg&s');"></div>
+                    <div class="absolute inset-0 bg-black opacity-40 group-hover:opacity-30 transition duration-300"></div>
+                    <div class="relative h-full flex items-center justify-center">
+                        <h3 class="text-white text-xl font-bold">Agbada</h3>
+                    </div>
+                </a>
+                <a href="#" class="group relative overflow-hidden rounded-lg h-48 md:h-64">
+                    <div class="absolute inset-0 bg-cover bg-center transition duration-500 group-hover:scale-110" style="background-image: url('https://c7684bdb45.mjedge.net/wp-content/uploads/zikoko/2025/05/IMG_2846.jpg');"></div>
+                    <div class="absolute inset-0 bg-black opacity-40 group-hover:opacity-30 transition duration-300"></div>
+                    <div class="relative h-full flex items-center justify-center">
+                        <h3 class="text-white text-xl font-bold">Senator Wears</h3>
+                    </div>
+                </a>
+                <a href="#" class="group relative overflow-hidden rounded-lg h-48 md:h-64">
+                    <div class="absolute inset-0 bg-cover bg-center transiti</a>on duration-500 group-hover:scale-110" style="background-image: url('data:image/jpeg;base64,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');"></div>
+                    <div class="absolute inset-0 bg-black opacity-40 group-hover:opacity-30 transition duration-300"></div>
+                    <div class="relative h-full flex items-center justify-center">
+                        <h3 class="text-white text-xl font-bold">Suits</h3>
+                    </div>
+                </a>
+                <a href="#" class="group relative overflow-hidden rounded-lg h-48 md:h-64">
+                    <div class="absolute inset-0 bg-cover bg-center transition duration-500 group-hover:scale-110" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQDxAQEBAPERAVEBcQEBUVEBUWFRUVFRUWFxcWFRUYHSggGBolGxUVITEhJSkrLy4wFyAzODMsNygtLisBCgoKDg0OGhAQGi0lICU4LTcxLSstLS0tLy0tMCsrKy0uLS0tLS0tLSstLzc1LS0tLS0tLS03Ly0tLS0tMSstLv/AABEIAQMAwgMBIgACEQEDEQH/xAAcAAEAAgMBAQEAAAAAAAAAAAAABQYDBAcBAgj/xABFEAACAQIDBQYCBgcGBQUAAAABAgADEQQSIQUiMUFRBhNhcYGRMqEHI0JSkrEUYnKCwdHwM0OisuLxJIOT0uEVNFNjwv/EABkBAQEBAQEBAAAAAAAAAAAAAAABAwIEBf/EAC0RAQACAQIEAwcFAQAAAAAAAAABAhEDEiExQVFxsfATIiNhgcHhBDKR0fGh/9oADAMBAAIRAxEAPwDuEREBERAREQEREBERARE8Y2FzoIHsTFh8QlQEowYA5TbkRyMywEREBERAREQEREBERAREQEREBERAREQEREBETHicQlNS7kKo/rSB9swAueEh9r42yHUC+gBNr+J/lNRdsCs1Wo27RooHy82JzAE/hOniOkqTYwvVz1dSxyVBrYK1xp4an3meJ1MxBa8acxlYsNhMTTzYhSQ1we6NxdV0JYc7+Wgt6WrC4haiLUX4WFx/I+MicHUZ8NRrXOYUxn15ruv8wT6TJsqpkqvRtZWvUQcg2mdR4ahh5mKTjg6t3S8RE0ckREBERAREQEREBERAREQEREBERAREjNu7ZTC07neqNpTS+pPj0EDY2ntGnh0zuf2QOLHoJR8XtapiSajGymqtCkoOgvrUI8bZVv8ArmRe1tpVKrO7tcjd8Adb2HIAX/ozLiValh8JYA2R658WqMwGnlSEnOspnFohuYTGCz0sp1CGodMpVXYEH8d/SROJBR2FxdSVPDUKQQfUW95l2SQHAbg31beIdRb52nztNsx1sWKWYE2OYZ1JHUXUTPTzp6+3pMJqzGr+n3dpXnslWzYZlPFarA/v2qe31k+q9IrZl+Ok4Hmttz/CxQ+d+Ujuw9bXEKeGSjUsTrqGQ/5BJ3EWFZLgZaqNSbxKgso/D3vyiWiRRgQCOBFxPZpbOqWzUmO8h91Oqt+fqDN2aQ5IiJQiIgIiICIiAiIgIiICIiAiJjxFUIrMeAF9OJ8BEzgeV6wUEkgaX8hzJ9jOXbQx7V61Ws19BZB05KPSXna9QrhazN8RQUz51WCG3lmlBoL9VVPip+czicxnw/7KzwmPrP8AENKup7tB13vd8tvYGSCuWo3JJKuvohRgB5THtOl3SYUMN4gF/AOXZAemhB9YwxvTrL/9eb/pOpHyM01OFc9p+7z143294+zBSNlvwIW1+hQ2v85tbWqAlCbAMLgHUHNlOnMfHNEPZWtcWqC3744+5+U82lVPd0raWFiOWgpCTVj4tJ8fJdHjpakeHmtHYat9ZW4f+1pGwY//ACVeUsG065Co/DLXpGx6M4Q/JzKt9HTAjFG2gp0U0/5p5ecsO33/AOErG98q5/EZGDf/AJ8plefeemscI+nkkNqP3T0a/AZu6qH9VzoT5Nb3Mlka4/OQ207VKFReIamfe1x8wJ89mtpd7TpEnV0sf26e63vYn0nVZc44p2IiaIREQEREBERAREQEREBERA8ZgASdABcmRtasajILaf2hB5AHduOpOv7pm1j9VC8mYBv2Rqfe1vWRWzcQKj16n2TU7tD1WmLHzGc1Jjq26Oqw1+11TLhkX79b/Ijv+aCUzA1AEccsg9wBb8yfSWztiS5wtNAS5aq1h0FJlueg3uMqOLqJhqDB23txmA1NiDaw6C66y1tWK7Z+Xm4tW2YmPn5N/t1TBWjWUWD4em4HQi3h0IHvoJBUtqU0rFS2a91fnZWWxPvr+6ZtYyu21MEjUPqkw9JKNfNbfBIUNTty0J/hcaw2ytnhFsNSHZbniwGmp87a/wC03mItWYljM7LxZuAEFlewJBQ31GYby31Nwbkg8rT42lvUqZ/a05jeHDqI7RYzu36hWC3vxyplJ9SDIettUdxSA6k+l9RaZ7ptFLT64NK1221Ijl+YX/6O9KWMOaxzUePTIbfmZvdosWP0TEi2vcuBpxJBEifo+wbuMSt8p+oYi3EFGANxyBU/+JY9sbDZ8LWQauabBeYLWuON9LzDUzueimNrKruy6A3tY/1xkb2LQ1MM6hirJXbIbfCSFcf5j85YdnMtWjTqrwdAw9RwI5EcJBbGUYbaNegRZaq97T6XXX03W/wS1jhLi0+9CX2T2lSpVOHqju6w0/VY66C/A3BFvCT85rtrZpp4itjGANJWKpfmzAG4Hg19Rwv4adC2fX7yjSqfepq3uoM2rbMJMYlsRETpCIiAiIgIiICIiAiIgaOMTvS1LPlBp65TvDMSL+HA28jITaOLpUKlLCUjSpMV0LahEAPAH4msDYTexuyqisalFyTlylTxsOFjztc+8qm2eyxxCs1auRUVSUAUhgRcgXJ/rWYW/d70O+nCW1tjbGGpUqlKgGepVUo9TjUbMLcbX9ALDlKfT7M13rBsYxLBKb0hwLBmKgVBf9X5S69g8BhKWGSoWWpXu4Z2OZhZyADcmxtl6cR1mDbePRcXWLEfFSYa/wB0EIuNeVTP626zOc1aVnMYj1/jWw6LSweLenbLUrrSA6AFqnAeBUSq0axC0zzyBxrxIbMb9LnT08pY9nVxVwmJwot39NxiEW/xhVCuF010Fx1zCVGjiAp7u4JQkpxGZCToNfPyIE91MbcPn6md2fXVr9qMFUq4ghA2Vj3gOtrMB0GnEzdw3ZfIqVL95YWIGovz043tp1uPWb1DEJVVVDBag3aRawDqb2pnkDxGt+JmKniO7c3zKw0bU5lI1IIHEactddJhSJnFYnFq9+sPRe+N1pjNbducTzwltkY2ph3V6Ys6bmtwHW9+7qdNb2PInxtOmbNxyYiitVODDUHirA2ZT4ggic3rYlalEPoWFrEcGB0H5n28TNjsr2hXDF1cHu6jIw3rEMWCFh97dK3HHc8Z1E7omcYmObis7ZiucxPKfsueCp/o9Z6P91VZqtE8lY71Sn73cftMPszR2vTw9Q08Z3pHdq+QrxvvLfUaWu41E+sRtvOSKIJQXvUJsunQ/wApCYAf8AtV2LNUSpXVbaA1CanDmd7j66Tz7+z0be6Gx+Lq1sFRaqxI3coJuzAklSSeVredve/9jq+fA0CTcgFT6E2+Vpz7E7uBw1wC7JTPgBkv/uect30c1wcPUp/ddDx+/Rpn87zXT6ubcoW2IiauSIiAiIgIiICIiAiIgJRvpKxhBoUVNibnQ63Y2U+waXmc17WUzWxVWqfgT6sfujeI8v4mcXng6rHFSsVi6i1bU2IZVzOb6tyUMR5k69JGbX21VIAz3IJOoF1UDXlfXQeMtux9gZ076pcPUJdST9kjd9LcvGV6vgKb1Gq5RkuSnjTTQfjf5WmW6MtKxOMq5hsfXaqgWqUZd8sLAqBroQNNPzkftDalarVLEkG97hQD5kgcTzM6BiMJTwmzwct8RivrG6rRU2UW5Z21vzHlIKlglIAtvk3bS9yToLfKemIea18obZwxTBmDsFuFuTbePDhzAAPoJNoq1P7UGsSBd2ZiwUePEEnpymbaG4FpALughyPvn4zfw4DynuzcMGuxF6a2L2sDbXKg63IGniZzF4iu+fX+uppNrxpV+vj1/hKYev3GHIWne66K2YgBhZEa/PQsdbzX7PIa2JpmscwBzkHgbfCLftMn8pi2xXb4CVuDmqa8HItYeCrp43k99H2BJFWotMuxZUDtoqhQWax8SwGlzuzGkzGnN55y21Yr7WKV5V81j2o9RcJVI3BkCIba5qhCLYctWGvym/tFadLDPTpalaJTXgAEIAJ4Dh8I9prbawwX9FDve+MpXF7IAgaobjnonPpwEy9p8URhamVbKKdgSLCx03V4niJlWOS3nhKAxqj9BwwW+bJSLsRrbujbj8h4+clPo6xYFetSB40KLj91cpPjxEj8cB/6fSQfZWl3hvzyqLeJ/Iek1+yGJybQpdHoBB5BLj/LN9Lqz1OjroiY6D3EyTVyREQEREBERAREQEREDHiauRHa17KSB1IHCc72uuYpQJt3jZq9r/CN5zflckC/jOjOtwQeYtOd4agzVK9YneLmnTBO73aemmYi/oPGY6vDi7r2Ye0lbJQ7tLKah7tLDVBbfK26ID7iVjBYbv6tOiDkRyC5+5RQEAnloLnzIm1tfFCrWbkiA0rXvYCzVSLacgul/hmGpiO4wVSuSFrYktSUD7NBSM/4jZLdBznOjXi71bYrjv69eKK27j1xGJZkv3SWWkvRFGWkoHLTW3Vp8UCEU1WuHBy0jwu5vc35qB85hweHZmCi2Ym5PLMf5DWZdo4m9lUHu1GRDoRl0LPcdTznotxnZH18Py81PdidSfp4/j+mibk6G/525+d5M0rUaOZvivcAW3qrDdB8FW1/WaWzaOZs9tFsQORN9xNeGuvp4zzalbM+UAWXdvYEZr77m3HUnTw8Zlq/EvFOkc2+h8HTnVnnPCGu4VjvEtdrk3tfmxJH9cZ1jstRNLA4dFp5WKGq5YEAGqS504m2YDkJzDZGD/SKtOmtNt9rXI1FJdXbeI5D/FOp1MU50z5RwAXXTgBm5cuA9Y/UWjlDPQrPOWHG5P03Bgliy99VPPggprZBoNah11Oh48tXt7VdsI62srEIOtyedvhGnjPNiVGqV8RXFMsAf0emdbEU9XOcnm5IPH4AZr9q3z1sHSO9mxAYoo4hLE+JNg2ug58pjT90Nb8n32kAGFIFhTDoBpbOA19Bbhpx5yuYGuUxmGe/KmTpawLkEexlh7WuTSp5r71YBVB6o/E8zf0HzlLqVLVVIOopU2OvA8bfOa6HVxrcodwwVeSYMrWzsRcA9QD7yewtS4mzlniIgIiICIiAiIgIiICcj2rth8NUxFEq+W9UJUtdUYO4BboLa+k65OJfSuKtDaDFSAjIKygoGGoykfiVr/tCSaxaMSsThjw+ENZ6eHpi+c5Va+i01+0T6Fj5eM0e0mKWriMqWNGkipTtzVBZTbqTmOvUSV7P01GGc01NMvRKC51p5nIqKvhdRr0MgqWCdXCNozG5J4eYPQAGWkRWHGruvPDq9pk06RJOrnKD0A+NvC53feagAJ0BBNtBrpeyqPE9Js4tlZgEJCqAq3OuVeGoHFjrMuzcPvZmAVr7ptoXPDTmFGvpeTdspN59diKe11I068o9TPr5M9X6mla1n4XFiO8YWY9LKpt59JChb6Kbk6Drb166fKbe0a5ZrK11UFV6kA6t4ljMOBoNiKqUUWz1Wy3tbKvNm8gfcznRrtrunnLv9ReNS8UryhaOxWB3auKLIAQaFJjqcq/GwGmhbS9+UsuKq0qNGpWOZ8iF7nUEgX0vZSfL859KlGgEpUl3UQU14sdDqbfZ1vrIrbOI72ph8P8AeqCo9yLGnRsxuOhYoON55rTus2rGKpnYWFelhaSVDYhQWy8Sx3mJJHVjy9ZCs4fay5QW7qiWOt7OQALnlpUPt4yZ78MLjvau99ndXrxuBpbmeXpK72THe1sVWLFQWVMqcCCCxUtyG+vDXQa9VOU2S3OIbHauoPqkzA1LsxIO6g3BYDmd9eOuvIGVzAItTG0aW7rSpM4HRaYOviSB/i6SzbcwZq16a2yUkRhpyzMpsB13fnK72H3sfiwoJWnoztxZ7lQB0QKDb35zfR5ONWM4dKwrSZwlSQmGkthTNWaZU3E9nxSOk+4UiIgexPIgIiICIiAlE+lfZ1N6WGrPwWsaDn9SspGvk60zL3I/b+ykxeGq4d+DroejA3B9xA5LsCtUankamVK0amY9WSoouPMEmfeIotWw7imQKi3te3Ayw7G7K18O1q5XKFempzXzZrAH8+M59t3adXBVyALglgRe39cZFQ9TahpsUr0mRwbkgXF+R62HrLAu1KJo2ouraFBa1wDrUcryLHTXlNVtr4fEqneIozXXfG7mXiLjRWsQeV/lNTGdmaJBdGelYXuGzL/Oc3rvmM9F07ezi23q+jlc2tlvqbaAL4j3+cufYDZL5KmN3GD3o4cVNNAd6oAAeJFvQ8bzmFJ65V1p1VqD4TmUq34iLC9vvSz4XtxjRTSi9DCqEUIoWsEAA0+G7cpdSZmODjSrFebohoHgaigDki2A8iRw4cpE7FNJsTicVZcgIw9BmObSnc1GBbkXNv3D1nPtodotpVbqrUFBv/ZshNjyzMb+1pAUtn1ajJSqVh0VWZnA8gAVHvMI0ZxxltOpDsXaHthg6dCsP0mm1TIVVUYM1zpwW/CUXYna2vkbC4Ojv1KpdqjXJXNYAqvDQAcb+U08J2XpLrUL1LakXFNPU6mb6dpMLg0HcICzEgFRcbuh3j8QvpfwM1rpxEYcTaZnK64quKNJi+ZzTol6gGrE2uQPHWYexWGyUqlUrlaqyuRzAyKQp8QWaRmxatavhqtW2Z6gAAPiL/nllm2XhjTpKrG7cWPieM7hzKaw7yVwzSEw51kzhOUomsPwmWYsNwmWAiIgIiICIiAiIgIiIGltinmotbiNROUfSJsUV1Wuo+Ib3g44/wBeM7DXG6ZRsfSCtUoP8Dar4HkZJVwuniGw5anUpLUpsbsrXAJH2lPIz7faGHykJTxC3+yMQwX5GW7bWy1zMrKD6Sk7W2caTbtyh4eB6GVEfXqk3CqqKeIA4+bHUzKuMqGn3ZCNbXMyhjYct64m5R2LVZM5yIOWZrTUxWHNN2QnUafK8qMdfFOyhN1RaxygLm1J1A/rSfeEx+Vw1QMSODq5V/U8GmXZ2zjWD2IBUC1+BJPM8uBmvjsC9FsrjyI1B9YEniNpYd/jbG1R9xnVV9csw4bDti6wsgVBZQqjRVHBRPvZGxxUGZ725Dr4kzo3ZXZCIM9hZeGnORU9sXBCjRROi6+Zm+Z8Az5Z4SW3hzrJrBnhILCC8n8EvCFTVDhMk+KQ0E+4CIiAiJ7A8iIgIiICIiB440Mq23MLnFx8S6jykxtbblDDD6xt61wo4/8AiVPF9olqrUbRV4WHHU9eskqq/aCib38JUdpkojNa9hedAXEJiVem9hWT4h94feX+IkDj9lJkbMy2ta3G/oIFHFZ8ZTZAo7xLOi3+IcDbqQDImorAkPcN48ZOYrYtWgwq0A1RQeQJIHjbX+M0MTthnNq1ClU6XzK48CwOvrKjTwlCpUOWmrMToQOHrJGrjQzihlDhSKate98ul/lMVDadVlajRoqoOlqYa+v3ibk+pkzsLswQ6tVZVbkDpbzH84G3s7DkkCdCwNDJTVbW0/oyK2TspKYNVyMq6kzbw23aTtY3S5st+BHLykVIkwq3MTbwlK8rls4KjJ7BUppYSjJvDU7CRWYCIiUIiICIiAiIgIiICCbC8THifge33T+UD8/dqO0jVsTWqC5u5y+QNh8gJr7G2gz06isdb3HmNRI0YQuxFiWJ0E+KSNSr5Rex0IMqLBSxZ3Kqkh13WPQjgfUW+ck8S/ejONGtdl6+I8PylWwtRkrFG4OLXHC+pX+I9ZIszFLIxWopzIfEciOYIuLeMjptYuthjTIqVDSqfZYPkYdSDK5Xpq1g+Nw1YDRTWXM4/wCYDc+pm7iXw+JUCuRh6vU6IT1V+AHgfnNQ9m0PDGYcj9un/wB0iNzY4ph17zHA0xwp0WWmnqqkZvYyeootRtyyoNSeQEqVDY+GonPVxNJwutlZWP4VJJPyktQx71FuqmnTOlND8R/Xfx6DgPGVUttLamZO7TSnfKvVvvMfTT1lI2htJxWbKxsDp6TfxOOJzlRuqpVT1bjf119hKySSb85cJLsvZDaBxOFpufiF0bzXT8rS5YGjwnPPomXNQqDpW/NVnVMBh+EiN3B0Oc3hPEWwnsKREQEREBERAREQEREBBERA4hsuhTw+03WoBlp4hgfIMbfKQ/beqlfGVXwwy0wdCNL9TLB25oGltSsRoHy1PdQD8wZ7T2phMPh6lGrh+8aoNHvYrpob9LzpFCRXdBY76MNOehuDNzaWLNIhgOJmriEam3eIb9bcCJ5SpPjKyUkG826o8TIrewWKViWFspFmW3Pr4TxsPRJuaVP8IkEwehUYA6g2I5G02KmOq2FqZF+dj8oMslelRpMzGxubqoHD0my2KLUWdb3K2XrrpIVsPUYsdCQpZ9b2A6zYwWN7ukV4m+7CPcZiWphUAA3d7nx0kaqzODme7czrPpqYubcOUo6z9DeEvh6h61T8gB/CdZw9HKPGUj6HcJl2cr21ZmPzMvk5UiIgIiICIiAiIgIiICIiAiIgc8+k7YdSpVo4mkuYhDTqW8DdT82nPsThajaVaTWHAg6j0n6EmviMBRqfHSRvNRLkfnKtgmHBjbpkN599na5wuMpYju2cU3zWta87vX7K4N/7rL5E/wAZH1ewmGPBmHmAf5RkcL2sq1MRUdVZVZywDC1gTeWbYtDDqWo4jE0VomkdQ2bUi4AtwN+U6HV+jykf7wfg/wBUxr9HFIH+0H/T/wBUZHLlXCUcNiKaCrWrVBlRguVFF7631MrP6BU+43tO+J9HdHnV9qf+qbuG7CYRdWzv6gD5C8ZH5+obJrNwQyb2d2Jxla2Wm2v6pt78J33C7CwtL4KFMHqRc+5kiB0jIiOymyv0TB0aB+JV3vM6mS8RIEREBERAREQET2IHkREBERAREQEREBERAREQEREBERAREQEREBERAREQEREAIiICDEQPZ5EQEREBERACIiAiIgIiICIiAiIgIERAREQERED/2Q==');"></div>
+                    <div class="absolute inset-0 bg-black opacity-40 group-hover:opacity-30 transition duration-300"></div>
+                    <div class="relative h-full flex items-center justify-center">
+                        <h3 class="text-white text-xl font-bold">Fila</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!-- Values Section -->
+    <section class="section values">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Values</h2>
+                <p>The principles that guide everything we do.</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Quality</h3>
+                    <p>We never compromise on quality. Every product in our collection undergoes rigorous testing to ensure it meets our high standards.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Sustainability</h3>
+                    <p>We're committed to minimizing our environmental impact through sustainable practices and eco-friendly packaging.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Customer Care</h3>
+                    <p>Our customers are at the heart of everything we do. We strive to provide exceptional service at every touchpoint.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+                <p>Don't just take our word for it - hear from our satisfied customers.</p>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial active">
+                    <p class="testimonial-text">"The quality of products from Nedu Fit is exceptional. I've been a customer for over three years and have never been disappointed. Their customer service is also top-notch!"</p>
+                    <p class="testimonial-author">- Chinedu Ndukwe, Loyal Customer</p>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"I appreciate Nedu Fit's commitment to sustainability. It's rare to find a company that offers great products while also caring for the environment."</p>
+                    <p class="testimonial-author">- Somto Emmanuel, Loyal Customer</p>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"The attention to detail in every product shows. You can tell that the team at Nedu Fit truly cares about what they're delivering to their customers."</p>
+                    <p class="testimonial-author">- Micheal Okpara, Farmer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>NEDU FIT</h3>
+                    <p>Providing quality products and exceptional service since 2010.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Shop</h3>
+                    <a href="#">New Arrivals</a>
+                    <a href="#">Best Sellers</a>
+                    <a href="product.html">Collections</a>
+                    <a href="#">Sale</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <a href="#">Contact Us</a>
+                    <a href="#">FAQs</a>
+                    <a href="#">Shipping & Returns</a>
+                    <a href="#">Care Guide</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <p>danfodio by mosque road, Aba</p>
+                    <p>Email: chinedundukwe055@gmail.com</p>
+                    <p>Phone: (+234) 9032342691</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Nedu Fit. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="about.js"></script>
+       
+   
+</body>
+</html>
